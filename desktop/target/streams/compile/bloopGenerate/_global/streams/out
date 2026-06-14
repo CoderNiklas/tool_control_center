@@ -1,0 +1,4 @@
+[debug] [desktop] Classpath dependencies List(core)
+[debug] [desktop] Dependencies from configurations List()
+[debug] Bloop wrote the configuration of project 'desktop' to '/home/niklas/Dokumente/code/tool_control_center/.bloop/desktop.json'
+[success] Generated .bloop/desktop.json

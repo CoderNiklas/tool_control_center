@@ -1,0 +1,7 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E006] Not Found Error: /home/niklas/Dokumente/code/tool_control_center/core/src/main/scala/dashboard/core/SystemdManager.scala:37:8 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m37 |[0m        Try {[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m        ^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m        Not found: Try[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m

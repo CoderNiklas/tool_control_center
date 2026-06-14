@@ -1,0 +1,65 @@
+[0m[[0m[0mdebug[0m] [0m[0mCreated transactional ClassFileManager with tempDir = /home/niklas/Dokumente/code/tool_control_center/core/target/scala-3.7.4/classes.bak[0m
+[0m[[0m[0mdebug[0m] [0m[0mAbout to delete class files:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$$anon$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$$anon$2.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$$anon$1.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0mWe backup class files:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$$anon$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$$anon$2.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$$anon$1.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0mRegistering generated classes:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$$anon$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$$anon$2.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Main$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceInfo$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	SystemdManager.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$$anon$1.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ServiceStatus$.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0mRemoving the temporary directory used for backing up class files: /home/niklas/Dokumente/code/tool_control_center/core/target/scala-3.7.4/classes.bak[0m
