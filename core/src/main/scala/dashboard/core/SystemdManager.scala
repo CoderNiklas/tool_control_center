@@ -9,7 +9,7 @@ enum ServiceStatus:
     case Active, Inactive, Failed, Unknown
 
 // Datamodel for the UI
-case class ServiceInfo(             // -> Wieso case class und nicht normal class?
+case class ServiceInfo(
     name:           String,
     description:    String,
     loadState:      String,
@@ -54,7 +54,7 @@ object SystemdManager:
 
             // Convert into ServiceInfo datastructure
             ServiceInfo(
-                name            = props.getOrElse("Id", serviceName),
+                name            = props.getOrElse("Id", s"$serviceName was not found."),
                 description     = props.getOrElse("Description", ""),
                 loadState       = props.getOrElse("LoadState", "unknown"),
                 activeState     = props.getOrElse("ActiveState", "unknown"),
@@ -79,14 +79,16 @@ object SystemdManager:
     }
 
 object Main:
-  def main(args: Array[String]): Unit =
-    SystemdManager.getServiceInfo("cleanup-downloads.timer") match
-        case Right(info) =>
-            println(s"Name:        ${info.name}")
-            println(s"Description: ${info.description}")
-            println(s"LoadState:   ${info.loadState}")
-            println(s"Active:      ${info.activeState} (${info.status()})")
-            println(s"SubState:    ${info.subState}")
+  def main(): Unit =
+    val serviceName: String = "cleanup-downloads.timer"
+    SystemdManager.getServiceInfo(serviceName=serviceName) match
+        case Right(serviceInfo) =>
+            println(s"Name:        ${serviceInfo.name}")
+            println("------------------------------------------")
+            println(s"Description: ${serviceInfo.description}")
+            println(s"LoadState:   ${serviceInfo.loadState}")
+            println(s"Active:      ${serviceInfo.activeState} (${serviceInfo.status()})")
+            println(s"SubState:    ${serviceInfo.subState}")
             
         case Left(error) =>
-            println(s"Fehler beim Abrufen des Services: ${error.getMessage}")
+            println(s"Error while requesting service $serviceName: ${error.getMessage}")
